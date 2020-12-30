@@ -8,7 +8,9 @@ If you're having issues with DuckStation, we may request a log file for you to h
 4. Check the `Log To System Console` and `Log To File`.
 5. Close and re-open DuckStation.
 6. Start your game and reproduce whichever issue you are having.
-7. Either screenshot the console window, or send us a copy of `duckstation.log` in your user directory (https://github.com/stenzek/duckstation/blob/master/README.md#user-directories).
+7. Either screenshot the console window, or:
+    - Close DuckStation.
+    - Send us a copy of `duckstation.log` in your user directory (https://github.com/stenzek/duckstation/blob/master/README.md#user-directories).
 
 **After you have sent us a copy of the log, be sure to disable logging to reduce disk wear and restore full performance.**
 
@@ -24,7 +26,8 @@ If you're having issues with DuckStation, we may request a log file for you to h
 4. Check `Log To File`.
 5. Close and re-open DuckStation.
 6. Start your game and reproduce whichever issue you are having.
-7. Send us a copy of `duckstation.log` in your user directory (`<storage>/duckstation/duckstation.log`).
+7. Close DuckStation.
+8. Send us a copy of `duckstation.log` in your user directory (`<storage>/duckstation/duckstation.log`).
 
 **After you have sent us a copy of the log, be sure to disable logging to reduce disk wear and restore full performance.**
 
