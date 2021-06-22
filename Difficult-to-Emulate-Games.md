@@ -185,6 +185,11 @@ TODO: Sort into categories or something... the list ended up being much longer t
 
 ***
 
+### Zen Nihon Joshi Pro Wrestling - Joou Densetsu - Yume no Taikousen
+ - lwr in branch delay slot, and lwl in load delay slot, can be tricky for recompilers
+
+***
+
 ### Remote Control Dandy
  - Requires VRAM transfers to be masked to 9 bits
 
