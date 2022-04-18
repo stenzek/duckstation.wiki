@@ -1,5 +1,7 @@
 DuckStation now supports using RAIntegration for cheevos instead of its own internal handler, which is useful for developing achievement sets.
 
+The RAIntegration support is intended as a **developer tool**, and users should use the much more user-friendly internal achievement support instead.
+
 To use RAIntegration, you must be:
  - Using the Qt frontend.
  - Using the x64 DuckStation build (there's no RAIntegration binaries for ARM64).
