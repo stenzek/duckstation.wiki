@@ -24,6 +24,12 @@ TODO: Sort into categories or something... the list ended up being much longer t
 
 ***
 
+### Spot Goes To Hollywood
+ - Requires GPU draw timing for the menus, presumably it alters the DMA chain after starting it
+ - First draws copy the background, which take a while, so plenty of time for that to happen
+
+***
+
 ### Valkyrie Profile
  - Requires DMA timing otherwise battles time out/lock up
  - Loop address from ADPCM blocks must be ignored with the register value taking precedence
