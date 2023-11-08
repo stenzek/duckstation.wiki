@@ -187,6 +187,7 @@ TODO: Sort into categories or something... the list ended up being much longer t
 ***
 
 ### Jackie Chan Stuntmaster
+### MTV Sports Games
  - Triggers interrupts by setting cop0 bits in software, can be tricky for recompilers
 
 ***
