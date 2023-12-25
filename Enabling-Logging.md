@@ -27,7 +27,7 @@ If you're having issues with DuckStation, we may request a log file for you to h
 5. Close and re-open DuckStation.
 6. Start your game and reproduce whichever issue you are having.
 7. Close DuckStation.
-8. Send us a copy of `duckstation.log` in your user directory (`<storage>/duckstation/duckstation.log`).
+8. Send us a copy of `duckstation.log` in your user directory (`<storage>/Android/data/com.github.stenzek.duckstation/files/duckstation.log`).
 
 **After you have sent us a copy of the log, be sure to disable logging to reduce disk wear and restore full performance.**
 
