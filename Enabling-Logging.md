@@ -32,5 +32,5 @@ If you're having issues with DuckStation, we may request a log file for you to h
 **After you have sent us a copy of the log, be sure to disable logging to reduce disk wear and restore full performance.**
 
 1. Open `Settings`, and swipe to the `Advanced` tab.
-2. Set the `Log Level` preference to `Debug`.
+2. Set the `Log Level` preference to `Information`.
 4. **Uncheck** the `Log To File` option.
