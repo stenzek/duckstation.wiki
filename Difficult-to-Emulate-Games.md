@@ -256,6 +256,12 @@ TODO: Sort into categories or something... the list ended up being much longer t
 
 ***
 
+### Kingsley's Adventure
+ - Creates new CLUTs by modulating existing CLUT with vertex colour and direct texturing.
+ - Will break hardware renderers that don't track CLUTs that have been drawn, instead of written.
+
+***
+
 ### Silent Hill
 ### Ghost In The Shell
 ### TwinBee RPG
