@@ -4,6 +4,8 @@ Note that **the texture replacement system is not going to be compatible with al
 
 Regardless, I feel the system's in a state where we can begin experimenting with it, and identify where the shortcomings are.
 
+For an explanation of why texture replacement on the PSX is so challenging, see https://github.com/stenzek/duckstation/pull/3244.
+
 # How to use it?
 
 1. Enable the texture cache in Graphics Settings -> Texture Replacements.
