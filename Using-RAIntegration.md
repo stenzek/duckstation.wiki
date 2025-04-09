@@ -16,4 +16,5 @@ To enable:
 5. Start DuckStation as normal. You will be prompted to log in to RetroAchivements the first time you start.
 6. Enable the debug menu (`Advanced Settings -> Show Debug Menu`), and there will be a `RAIntegration` submenu at the top which you can use to interact with RAIntegration.
 
+As of the preview build released on 2025/04/10, RAIntegration is enabled through rc_client. You can enable it by simply checking the "Enable RAIntegration" option under Achievements settings, steps 2 through 6 are not necessary. You still need to download the DLL, the option will be disabled if it does not exist.
 
