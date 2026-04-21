@@ -4,9 +4,9 @@ This page describes the process for creating and keeping a new translation up to
 
 ## Qt Dependencies Setup
 
-1. Download `deps-x64.7z` from https://github.com/stenzek/duckstation-ext-qt-minimal/releases/tag/latest.
-2. Extract to the `dep\msvc` directory.
-3. Verify you have `lupdate.exe` in the following path (replace `D:\Projects\duckstation` with your clone path): `D:\Projects\duckstation\dep\msvc\deps-x64\bin`.
+1. Clone the repository.
+2. Download the dependencies pack from https://github.com/duckstation/dependencies. You'll need the `deps-windows-x64.7z` file. Extract it to `dep\prebuilt`.
+3. Verify you have `lupdate.exe` in the following path (replace `D:\Projects\duckstation` with your clone path): `D:\Projects\duckstation\dep\prebuilt\windows-x64\bin`.
 
 ## Create New Translation
 1. Clone the repository in the same way as described in the main **README** (submodules/recursive clone).
@@ -24,7 +24,7 @@ This page describes the process for creating and keeping a new translation up to
 
 # Linux
 ## Create New Translation
-1. Clone the repository in the same way as described in the main **README** (submodules/recursive clone).
+1. Clone the repository in the same way as described in the main **README**.
 2. Run `cd src/duckstation-qt` and `lupdate ./ ../core/ ../util/ -tr-function-alias QT_TRANSLATE_NOOP+=TRANSLATE,QT_TRANSLATE_NOOP+=TRANSLATE_SV,QT_TRANSLATE_NOOP+=TRANSLATE_STR,QT_TRANSLATE_NOOP+=TRANSLATE_FS,QT_TRANSLATE_NOOP3+=TRANSLATE_DISAMBIG,QT_TRANSLATE_NOOP3+=TRANSLATE_DISAMBIG_SV,QT_TRANSLATE_NOOP3+=TRANSLATE_DISAMBIG_STR,QT_TRANSLATE_NOOP3+=TRANSLATE_DISAMBIG_FS,QT_TRANSLATE_N_NOOP3+=TRANSLATE_FMT,QT_TRANSLATE_NOOP+=TRANSLATE_NOOP,QT_TRANSLATE_NOOP3+=TRANSLATE_DISAMBIG_NOOP,translate+=TRANSLATE_PLURAL_STR,translate+=TRANSLATE_PLURAL_SSTR,translate+=TRANSLATE_PLURAL_FS -ts translations/duckstation-qt_LANGUAGE_CODE_HERE.ts` manually. The file name should follow the `appname_language[_country].ts` convention specified [here](https://doc.qt.io/qt-5/linguist-translators.html#changing-the-target-locale).
 	- This should create a new `.ts` file for your language in the `translations` directory. 
 	- You can find a list of language codes here: https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes (use the **639-1** code). 
