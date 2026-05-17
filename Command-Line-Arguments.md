@@ -1,5 +1,5 @@
 ```
-DuckStation Qt Frontend Version 0.1-3076-g7f6586b3 (master)
+DuckStation Version 0.1-11324-gdc5c5b7c3 (master)
 https://github.com/stenzek/duckstation
 
 Usage: duckstation-qt-x64-ReleaseLTCG.exe [parameters] [--] [boot filename]
@@ -9,6 +9,7 @@ Usage: duckstation-qt-x64-ReleaseLTCG.exe [parameters] [--] [boot filename]
   -batch: Enables batch mode (exits after powering off).
   -fastboot: Force fast boot for provided filename.
   -slowboot: Force slow boot for provided filename.
+  -bios: Boot into the BIOS shell.
   -resume: Load resume save state. If a boot filename is provided,
     that game's resume state will be loaded, otherwise the most
     recent resume save state will be loaded.
@@ -17,14 +18,12 @@ Usage: duckstation-qt-x64-ReleaseLTCG.exe [parameters] [--] [boot filename]
     a global state will be loaded.
   -statefile <filename>: Loads state from the specified filename.
     No boot filename is required with this option.
+  -exe <filename>: Boot the specified exe instead of loading from disc.
   -fullscreen: Enters fullscreen mode immediately after starting.
   -nofullscreen: Prevents fullscreen mode from triggering if enabled.
-  -portable: Forces "portable mode", data in same directory.
-  -nocontroller: Prevents the emulator from polling for controllers.
-                 Try this option if you're having difficulties starting
-                 the emulator.
-  -settings <filename>: Loads a custom settings configuration from the
-    specified filename. Default settings applied if file not found.
+  -nogui: Disables main window from being shown, exits on shutdown.
+  -bigpicture: Automatically starts big picture UI.
+  -earlyconsole: Creates console as early as possible, for logging.
   --: Signals that no more arguments will follow and the remaining
     parameters make up the filename. Use when the filename contains
     spaces or starts with a dash.
