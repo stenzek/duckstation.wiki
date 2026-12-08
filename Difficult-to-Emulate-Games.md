@@ -116,6 +116,12 @@ TODO: Sort into categories or something... the list ended up being much longer t
 
 ***
 
+### Vib-Ribbon
+
+ - Patches SPU functions (in KSEG0) and then executes it through KSEG1 without flushing cache, effectively SMC.
+
+***
+
 ### Formula One 99
  - Requires CPU icache emulation
 
