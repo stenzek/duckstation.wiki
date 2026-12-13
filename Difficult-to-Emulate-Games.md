@@ -122,6 +122,12 @@ TODO: Sort into categories or something... the list ended up being much longer t
 
 ***
 
+### Um Jammer Lammy
+
+ - Plays sound effects through SPU voice 3, downloads the capture buffer to main RAM, then reuploads to the reverb work area. Reverb input is disabled, and PCM samples play back at 22KHz.
+
+***
+
 ### Formula One 99
  - Requires CPU icache emulation
 
