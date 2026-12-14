@@ -128,6 +128,12 @@ TODO: Sort into categories or something... the list ended up being much longer t
 
 ***
 
+### Disney's Hercules Action Game
+
+ - Lip syncs by DMA-reading the SPU's CD audio capture buffer and using the volume to pick a mouth shape, but it starts two of those reads per update, and the second doesn't wait for the first to finish. When a read completes, the game's IRQ handler turns SPU transfers off. Transferring too quickly or too slowly will result in a hung DMA and later resumed at the wrong SPU address.
+
+***
+
 ### Formula One 99
  - Requires CPU icache emulation
 
