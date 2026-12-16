@@ -37,6 +37,15 @@ TODO: Sort into categories or something... the list ended up being much longer t
 
 ***
 
+### Mad Stalker - Full Metal Force
+ - Sprites in the intro FMV will flicker if draws complete too quickly.
+
+***
+
+### Kyousouba Ikusei Simulation - Derby Stallion 99
+ - Absolute pain in the ass game, needs very accurate draw timings **and** CPU timings to not lock up at the photo scene.
+ - Reads back GPU data, manipulates it on the CPU, then reuploads. This also needs to pass timing.
+
 ### Valkyrie Profile
  - Requires DMA timing otherwise battles time out/lock up
  - Loop address from ADPCM blocks must be ignored with the register value taking precedence
